@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pedro Amaral | Desenvolvedor Full Stack</title>
+  <meta name="description" content="Portfólio de Pedro Henrique Teixeira Amaral, Desenvolvedor Full Stack Júnior (Angular, TypeScript, C#/.NET)." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='16' fill='%237c3aed'/><text x='50%25' y='56%25' font-family='Arial' font-weight='700' font-size='30' fill='white' text-anchor='middle' dominant-baseline='middle'>PA</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="bg-glow bg-glow--1" aria-hidden="true"></div>
+  <div class="bg-glow bg-glow--2" aria-hidden="true"></div>
+
+  <!-- ================= HEADER ================= -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#home" class="logo" aria-label="Pedro Amaral">
+        <span class="logo__mark">P</span>
+        <span class="logo__text">Pedro<span class="text-gradient">Amaral</span></span>
+      </a>
+
+      <ul class="nav__menu" id="nav-menu">
+        <li><a href="#home" class="nav__link active" data-i18n="nav.home">Início</a></li>
+        <li><a href="#about" class="nav__link" data-i18n="nav.about">Sobre</a></li>
+        <li><a href="#experience" class="nav__link" data-i18n="nav.experience">Experiência</a></li>
+        <li><a href="#skills" class="nav__link" data-i18n="nav.skills">Habilidades</a></li>
+        <li><a href="#certificates" class="nav__link" data-i18n="nav.certificates">Certificados</a></li>
+        <li><a href="#projects" class="nav__link" data-i18n="nav.projects">Projetos</a></li>
+        <li><a href="#contact" class="nav__link" data-i18n="nav.contact">Contato</a></li>
+      </ul>
+
+      <div class="nav__actions">
+        <div class="lang-switch" role="group" aria-label="Idioma / Language">
+          <button class="lang-btn active" data-lang="pt" aria-label="Português (Brasil)" title="Português (Brasil)">
+            <svg viewBox="0 0 28 20" aria-hidden="true">
+              <rect width="28" height="20" fill="#009C3B"/>
+              <polygon points="14,2.2 25.6,10 14,17.8 2.4,10" fill="#FFDF00"/>
+              <circle cx="14" cy="10" r="4.6" fill="#002776"/>
+              <path d="M9.6 9.1 Q14 7.6 18.4 10.6" stroke="#fff" stroke-width="0.9" fill="none"/>
+            </svg>
+          </button>
+          <button class="lang-btn" data-lang="en" aria-label="English (US)" title="English (US)">
+            <svg viewBox="0 0 28 20" aria-hidden="true">
+              <rect width="28" height="20" fill="#B22234"/>
+              <g fill="#fff">
+                <rect y="1.54" width="28" height="1.54"/><rect y="4.62" width="28" height="1.54"/>
+                <rect y="7.69" width="28" height="1.54"/><rect y="10.77" width="28" height="1.54"/>
+                <rect y="13.85" width="28" height="1.54"/><rect y="16.92" width="28" height="1.54"/>
+              </g>
+              <rect width="12" height="10.77" fill="#3C3B6E"/>
+              <g fill="#fff">
+                <circle cx="2" cy="2" r=".6"/><circle cx="5" cy="2" r=".6"/><circle cx="8" cy="2" r=".6"/><circle cx="11" cy="2" r=".6"/>
+                <circle cx="3.5" cy="4.2" r=".6"/><circle cx="6.5" cy="4.2" r=".6"/><circle cx="9.5" cy="4.2" r=".6"/>
+                <circle cx="2" cy="6.4" r=".6"/><circle cx="5" cy="6.4" r=".6"/><circle cx="8" cy="6.4" r=".6"/><circle cx="11" cy="6.4" r=".6"/>
+                <circle cx="3.5" cy="8.6" r=".6"/><circle cx="6.5" cy="8.6" r=".6"/><circle cx="9.5" cy="8.6" r=".6"/>
+              </g>
+            </svg>
+          </button>
+        </div>
+
+        <button class="icon-btn" id="theme-toggle" data-i18n-aria="theme.toggle" aria-label="Alternar tema">
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v2.5M12 20v2.5M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M1.5 12H4M20 12h2.5M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/></svg>
+        </button>
+
+        <button class="icon-btn nav__toggle" id="nav-toggle" data-i18n-aria="nav.menu" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ================= HERO ================= -->
+    <section class="hero section" id="home">
+      <div class="container hero__grid">
+        <div class="hero__content reveal">
+          <div class="socials">
+            <a href="https://www.linkedin.com/in/pedro-h-teixeira-amaral-undefined-8266923a7" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.1c.5-.9 1.8-1.9 3.7-1.9 4 0 4.7 2.6 4.7 6V21h-4v-5.1c0-1.2 0-2.8-1.7-2.8s-2 1.3-2 2.7V21h-4z"/></svg>
+            </a>
+            <a href="mailto:pedrohta007@gmail.com" aria-label="E-mail">
+              <svg viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.4L20 7H4l8 5.4zM4 9.2V17h16V9.2l-8 5.4-8-5.4z"/></svg>
+            </a>
+            <a href="https://wa.me/5527999096985" target="_blank" rel="noopener" aria-label="WhatsApp">
+              <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3-.2.2-.8.8-.8 2s.9 2.3 1 2.5c.1.2 1.7 2.6 4.1 3.7 1.5.7 2.1.7 2.9.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.4-.3z"/></svg>
+            </a>
+          </div>
+
+          <h1 class="hero__title">
+            <span data-i18n="hero.greeting">Olá, eu sou o</span>
+            <span class="hero__name text-gradient">Pedro Amaral</span>
+          </h1>
+          <h2 class="hero__role" data-i18n="hero.role">Desenvolvedor Full Stack Júnior</h2>
+          <p class="hero__desc" data-i18n="hero.desc">Crio aplicações web modernas e responsivas com Angular, TypeScript e C#/.NET. Apaixonado por código limpo, boas interfaces e por transformar problemas complexos em soluções simples.</p>
+
+          <div class="hero__buttons">
+            <a href="assets/curriculo-pedro-amaral.pdf" class="btn btn--primary" download>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m0 0-4.5-4.5M12 15l4.5-4.5M4 20h16"/></svg>
+              <span data-i18n="hero.cv">Baixar CV</span>
+            </a>
+            <a href="#contact" class="btn btn--ghost">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3zM3 6l9 7 9-7"/></svg>
+              <span data-i18n="hero.hire">Contrate-me</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero__visual reveal">
+          <div class="hero__orb"></div>
+          <div class="hero__photo">
+            <div class="photo-frame">
+              <img src="assets/pedro.jpeg" alt="Foto de Pedro Henrique Teixeira Amaral" data-i18n-alt="hero.photoAlt" />
+            </div>
+          </div>
+          <div class="float-badge float-badge--1" title="Angular">
+            <svg viewBox="0 0 24 24"><path d="M12 2 3 5.2l1.4 11.9L12 22l7.6-4.9L21 5.2zm0 2.2 5.6 12.5h-2.1l-1.1-2.8H9.6l-1.1 2.8H6.4zm0 4.3-1.7 4h3.4z" fill="#ff4f78"/></svg>
+          </div>
+          <div class="float-badge float-badge--2"><span>&lt;/&gt;</span></div>
+          <div class="float-badge float-badge--3"><span class="ts">TS</span></div>
+          <div class="float-badge float-badge--4"><span class="cs">C#</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section class="about section" id="about">
+      <div class="container about__grid">
+        <div class="about__visual reveal">
+          <div class="about__blob">
+            <div><img src="assets/pedro.jpeg" alt="" /></div>
+          </div>
+        </div>
+
+        <div class="about__content reveal">
+          <span class="eyebrow" data-i18n="about.eyebrow">Sobre mim</span>
+          <h2 class="section__title">
+            <span data-i18n="about.title1">Transformando ideias em</span>
+            <span class="text-gradient" data-i18n="about.title2">realidade digital</span>
+          </h2>
+          <p class="about__text" data-i18n="about.text1">Sou Desenvolvedor Full Stack Júnior com experiência prática na criação de aplicações web usando Angular 16+, TypeScript, HTML5 e CSS/SCSS no front-end, e C#, .NET 6 e bancos SQL/NoSQL no back-end.</p>
+          <p class="about__text" data-i18n="about.text2">Gosto de construir interfaces responsivas, APIs eficientes e de aplicar boas práticas de código limpo. Sou colaborativo, adaptável e estou sempre estudando automação com IA e cloud para resolver problemas complexos em equipe.</p>
+
+          <div class="stats">
+            <div class="stat">
+              <strong><span class="counter" data-target="3">0</span>+</strong>
+              <span data-i18n="about.stat1">Anos de experiência</span>
+            </div>
+            <div class="stat">
+              <strong><span class="counter" data-target="14">0</span>+</strong>
+              <span data-i18n="about.stat2">Tecnologias</span>
+            </div>
+            <div class="stat">
+              <strong><span class="counter" data-target="100">0</span>%</strong>
+              <span data-i18n="about.stat3">Dedicação</span>
+            </div>
+          </div>
+
+          <div class="about__meta">
+            <div class="meta-item">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>
+              <span>Cariacica - ES, <span data-i18n="about.country">Brasil</span></span>
+            </div>
+            <div class="meta-item">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c2.5 2 9.5 2 12 0v-5"/></svg>
+              <span data-i18n="about.education">Ensino Médio Completo — EEEFM Francelina Carneiro Setúbal (2023)</span>
+            </div>
+            <div class="meta-item">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><path d="M2.5 12h19M12 2.5c2.8 3 2.8 16 0 19M12 2.5c-2.8 3-2.8 16 0 19"/></svg>
+              <span data-i18n="about.languages">Português (nativo)</span>
+            </div>
+          </div>
+
+          <a href="#contact" class="btn btn--primary btn--sm">
+            <span data-i18n="about.cta">Vamos conversar</span>
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-5-5 5 5-5 5"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= EXPERIENCE ================= -->
+    <section class="experience section" id="experience">
+      <div class="container">
+        <span class="eyebrow reveal" data-i18n="exp.eyebrow">Trajetória</span>
+        <h2 class="section__title reveal"><span data-i18n="exp.title1">Experiência</span> <span class="text-gradient" data-i18n="exp.title2">Profissional</span></h2>
+
+        <article class="exp-card card reveal">
+          <div class="exp-card__head">
+            <div class="exp-card__icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/></svg>
+            </div>
+            <div>
+              <h3 data-i18n="exp.role">Desenvolvedor Full Stack Júnior (Foco em Front-end)</h3>
+              <p class="exp-card__company">Vila Info — Cariacica, ES</p>
+            </div>
+            <span class="pill pill--live"><span class="dot"></span><span data-i18n="exp.period">10/2023 – Atual</span></span>
+          </div>
+          <ul class="exp-card__list">
+            <li data-i18n="exp.item1">Desenvolvimento e evolução de novas funcionalidades para aplicações web utilizando Angular 16+ e C#/.NET 6.</li>
+            <li data-i18n="exp.item2">Criação de interfaces responsivas e dinâmicas com HTML5, CSS/SCSS e TypeScript, com foco em UX e animações.</li>
+            <li data-i18n="exp.item3">Desenvolvimento e integração de APIs RESTful e implementação de regras de negócio.</li>
+            <li data-i18n="exp.item4">Modelagem e manipulação de dados utilizando bancos SQL e NoSQL.</li>
+            <li data-i18n="exp.item5">Escrita de testes unitários e de integração para validação de qualidade.</li>
+            <li data-i18n="exp.item6">Participação em revisões de código (Code Review), testes de QA e rotinas com metodologias ágeis.</li>
+          </ul>
+          <div class="tags">
+            <span>Angular 16+</span><span>TypeScript</span><span>C#</span><span>.NET 6</span><span>SCSS</span><span>REST APIs</span><span>SQL / NoSQL</span><span data-i18n="exp.tagAgile">Metodologias Ágeis</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ================= SKILLS ================= -->
+    <section class="skills section" id="skills">
+      <div class="container">
+        <span class="eyebrow reveal" data-i18n="skills.eyebrow">Especialidades</span>
+        <h2 class="section__title reveal"><span data-i18n="skills.title1">Habilidades &amp;</span> <span class="text-gradient" data-i18n="skills.title2">Tecnologias</span></h2>
+
+        <div class="skills__grid" id="skills-grid"><!-- preenchido via JS --></div>
+
+        <div class="soft reveal">
+          <h3 class="soft__title" data-i18n="skills.softTitle">Competências</h3>
+          <div class="tags tags--lg" id="soft-skills"><!-- preenchido via JS --></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CERTIFICATES ================= -->
+    <section class="certs section" id="certificates">
+      <div class="container certs__grid">
+        <div class="certs__content">
+          <span class="eyebrow reveal" data-i18n="certs.eyebrow">Conquistas</span>
+          <h2 class="section__title reveal"><span data-i18n="certs.title1">Cursos &amp;</span> <span class="text-gradient" data-i18n="certs.title2">Certificações</span></h2>
+
+          <div class="certs__list">
+            <article class="cert card reveal">
+              <div class="cert__icon cert__icon--pink">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="7" width="16" height="12" rx="3"/><path d="M12 3v4M9 12h.01M15 12h.01M9 16h6"/></svg>
+              </div>
+              <div class="cert__body">
+                <h3 data-i18n="certs.c1.title">Agentes de IA com n8n (Curso de Extensão)</h3>
+                <p class="cert__issuer" data-i18n="certs.c1.issuer">Faculdade de Tecnologia Rocketseat · 4h</p>
+                <p class="cert__desc" data-i18n="certs.c1.desc">Criação e gestão de agentes de IA na plataforma no-code n8n, manipulação avançada de dados e automações escaláveis.</p>
+              </div>
+              <div class="cert__side">
+                <span class="cert__date"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span data-i18n="certs.c1.date">Mar 2026</span></span>
+                <span class="pill pill--ok" data-i18n="certs.done">Concluído</span>
+              </div>
+            </article>
+
+            <article class="cert card reveal">
+              <div class="cert__icon cert__icon--orange">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 18a5 5 0 0 1-.6-10A6 6 0 0 1 18 9a4.5 4.5 0 0 1-.5 9z"/></svg>
+              </div>
+              <div class="cert__body">
+                <h3 data-i18n="certs.c2.title">Fundamentos de Cloud Computing e Arquitetura AWS</h3>
+                <p class="cert__issuer">Rocketseat · Online</p>
+                <p class="cert__desc" data-i18n="certs.c2.desc">Conceitos de computação em nuvem, serviços fundamentais da AWS, gestão de instâncias, armazenamento e escalabilidade.</p>
+              </div>
+              <div class="cert__side">
+                <span class="cert__date"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>Online</span>
+                <span class="pill pill--ok" data-i18n="certs.done">Concluído</span>
+              </div>
+            </article>
+
+            <article class="cert card reveal">
+              <div class="cert__icon cert__icon--blue">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 8-5 4 5 4M16 8l5 4-5 4M14 4l-4 16"/></svg>
+              </div>
+              <div class="cert__body">
+                <h3 data-i18n="certs.c3.title">Discover — Desenvolvimento Web</h3>
+                <p class="cert__issuer">Rocketseat · EAD</p>
+                <p class="cert__desc" data-i18n="certs.c3.desc">Fundamentos de desenvolvimento web, JavaScript moderno (ES6+), HTML5, CSS3, protocolos HTTP e lógica de programação front-end.</p>
+              </div>
+              <div class="cert__side">
+                <span class="cert__date"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><span data-i18n="certs.c3.date">Ago – Dez 2026</span></span>
+                <span class="pill pill--progress" data-i18n="certs.progress">Cursando</span>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="certs__visual reveal" aria-hidden="true">
+          <div class="grad-orb">
+            <svg class="grad-cap" viewBox="0 0 120 120">
+              <defs>
+                <linearGradient id="capGrad" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0" stop-color="#a78bfa"/><stop offset="1" stop-color="#6d28d9"/>
+                </linearGradient>
+              </defs>
+              <polygon points="60,18 112,42 60,66 8,42" fill="url(#capGrad)"/>
+              <path d="M30 52v22c0 8 60 8 60 0V52L60 66z" fill="#4c1d95"/>
+              <path d="M104 46v28" stroke="#fbbf24" stroke-width="3"/>
+              <circle cx="104" cy="78" r="5" fill="#fbbf24"/>
+            </svg>
+            <div class="scroll-paper"><span></span></div>
+          </div>
+          <span class="confetti c1"></span><span class="confetti c2"></span><span class="confetti c3"></span><span class="confetti c4"></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= PROJECTS ================= -->
+    <section class="projects section" id="projects">
+      <div class="container">
+        <div class="projects__head">
+          <div>
+            <span class="eyebrow reveal" data-i18n="projects.eyebrow">Portfólio</span>
+            <h2 class="section__title reveal"><span data-i18n="projects.title1">Meus</span> <span class="text-gradient" data-i18n="projects.title2">Projetos</span></h2>
+          </div>
+          <div class="carousel__controls">
+            <button class="icon-btn icon-btn--outline" id="prev-project" data-i18n-aria="projects.prev" aria-label="Projeto anterior">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
+            </button>
+            <button class="icon-btn icon-btn--outline" id="next-project" data-i18n-aria="projects.next" aria-label="Próximo projeto">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="carousel" id="projects-track"><!-- preenchido via JS --></div>
+      </div>
+    </section>
+
+    <!-- ================= CONTACT ================= -->
+    <section class="contact section" id="contact">
+      <div class="container">
+        <div class="contact__box card reveal">
+          <div class="contact__intro">
+            <span class="eyebrow" data-i18n="contact.eyebrow">Contato</span>
+            <h2 class="section__title"><span data-i18n="contact.title1">Vamos construir algo</span> <span class="text-gradient" data-i18n="contact.title2">juntos?</span></h2>
+            <p data-i18n="contact.text">Estou aberto a novas oportunidades, projetos e parcerias. Me mande uma mensagem e eu respondo o quanto antes!</p>
+            <a href="mailto:pedrohta007@gmail.com" class="btn btn--primary">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3zM3 6l9 7 9-7"/></svg>
+              <span data-i18n="contact.cta">Enviar e-mail</span>
+            </a>
+          </div>
+
+          <div class="contact__list">
+            <a class="contact-item" href="mailto:pedrohta007@gmail.com">
+              <span class="contact-item__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3zM3 6l9 7 9-7"/></svg></span>
+              <span><small>E-mail</small>pedrohta007@gmail.com</span>
+            </a>
+            <a class="contact-item" href="https://wa.me/5527999096985" target="_blank" rel="noopener">
+              <span class="contact-item__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></span>
+              <span><small data-i18n="contact.phone">Telefone / WhatsApp</small>+55 (27) 99909-6985</span>
+            </a>
+            <a class="contact-item" href="https://www.linkedin.com/in/pedro-h-teixeira-amaral-undefined-8266923a7" target="_blank" rel="noopener">
+              <span class="contact-item__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg></span>
+              <span><small>LinkedIn</small>Pedro H. Teixeira Amaral</span>
+            </a>
+            <div class="contact-item">
+              <span class="contact-item__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+              <span><small data-i18n="contact.location">Localização</small>Cariacica - ES, <span data-i18n="about.country">Brasil</span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p>© <span id="year"></span> Pedro Henrique Teixeira Amaral. <span data-i18n="footer.rights">Todos os direitos reservados.</span></p>
+      <a href="#home" class="footer__top" data-i18n="footer.top">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

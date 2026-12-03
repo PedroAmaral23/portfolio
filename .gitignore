@@ -1,0 +1,20 @@
+# Local tooling and deployment settings
+/.claude/
+/.playwright-cli/
+/.vercel/
+/node_modules/
+/playwright-report/
+/test-results/
+
+# Local environment and OS files
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local source copies and unused photo
+/Curriculo Pedro Henrique Teixeira Amaral (1).pdf
+/Foto-pedro.jpeg
+/WhatsApp Image 2026-11-26 at 17.45.40.jpeg

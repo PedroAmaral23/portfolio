@@ -1,0 +1,252 @@
+/* =========================================================
+   Traduções / Translations
+   - Textos fixos: atributo data-i18n="chave" no HTML
+   - Listas (habilidades, projetos): objetos abaixo
+   ========================================================= */
+
+const translations = {
+  pt: {
+    'meta.title': 'Pedro Amaral | Desenvolvedor Full Stack',
+
+    'nav.home': 'Início',
+    'nav.about': 'Sobre',
+    'nav.experience': 'Experiência',
+    'nav.skills': 'Habilidades',
+    'nav.certificates': 'Certificados',
+    'nav.projects': 'Projetos',
+    'nav.contact': 'Contato',
+    'nav.menu': 'Abrir menu',
+    'theme.toggle': 'Alternar tema claro/escuro',
+
+    'hero.greeting': 'Olá, eu sou o',
+    'hero.role': 'Desenvolvedor Full Stack Júnior',
+    'hero.desc': 'Crio aplicações web modernas e responsivas com Angular, TypeScript e C#/.NET. Apaixonado por código limpo, boas interfaces e por transformar problemas complexos em soluções simples.',
+    'hero.cv': 'Baixar CV',
+    'hero.hire': 'Contrate-me',
+    'hero.photoAlt': 'Foto de Pedro Henrique Teixeira Amaral',
+
+    'about.eyebrow': 'Sobre mim',
+    'about.title1': 'Transformando ideias em',
+    'about.title2': 'realidade digital',
+    'about.text1': 'Sou Desenvolvedor Full Stack Júnior com experiência prática na criação de aplicações web usando Angular 16+, TypeScript, HTML5 e CSS/SCSS no front-end, e C#, .NET 6 e bancos SQL/NoSQL no back-end.',
+    'about.text2': 'Gosto de construir interfaces responsivas, APIs eficientes e de aplicar boas práticas de código limpo. Sou colaborativo, adaptável e estou sempre estudando automação com IA e cloud para resolver problemas complexos em equipe.',
+    'about.stat1': 'Anos de experiência',
+    'about.stat2': 'Tecnologias',
+    'about.stat3': 'Dedicação',
+    'about.country': 'Brasil',
+    'about.education': 'Ensino Médio Completo — EEEFM Francelina Carneiro Setúbal (2023)',
+    'about.languages': 'Português (nativo)',
+    'about.cta': 'Vamos conversar',
+
+    'exp.eyebrow': 'Trajetória',
+    'exp.title1': 'Experiência',
+    'exp.title2': 'Profissional',
+    'exp.role': 'Desenvolvedor Full Stack Júnior (Foco em Front-end)',
+    'exp.period': '10/2023 – Atual',
+    'exp.item1': 'Desenvolvimento e evolução de novas funcionalidades para aplicações web utilizando Angular 16+ e C#/.NET 6.',
+    'exp.item2': 'Criação de interfaces responsivas e dinâmicas com HTML5, CSS/SCSS e TypeScript, com foco em UX e animações.',
+    'exp.item3': 'Desenvolvimento e integração de APIs RESTful e implementação de regras de negócio.',
+    'exp.item4': 'Modelagem e manipulação de dados utilizando bancos SQL e NoSQL.',
+    'exp.item5': 'Escrita de testes unitários e de integração para validação de qualidade.',
+    'exp.item6': 'Participação em revisões de código (Code Review), testes de QA e rotinas com metodologias ágeis.',
+    'exp.tagAgile': 'Metodologias Ágeis',
+
+    'skills.eyebrow': 'Especialidades',
+    'skills.title1': 'Habilidades &',
+    'skills.title2': 'Tecnologias',
+    'skills.softTitle': 'Competências',
+
+    'certs.eyebrow': 'Conquistas',
+    'certs.title1': 'Cursos &',
+    'certs.title2': 'Certificações',
+    'certs.done': 'Concluído',
+    'certs.progress': 'Cursando',
+    'certs.c1.title': 'Agentes de IA com n8n (Curso de Extensão)',
+    'certs.c1.issuer': 'Faculdade de Tecnologia Rocketseat · 4h',
+    'certs.c1.desc': 'Criação e gestão de agentes de IA na plataforma no-code n8n, manipulação avançada de dados e automações escaláveis.',
+    'certs.c1.date': 'Mar 2026',
+    'certs.c2.title': 'Fundamentos de Cloud Computing e Arquitetura AWS',
+    'certs.c2.desc': 'Conceitos de computação em nuvem, serviços fundamentais da AWS, gestão de instâncias, armazenamento e escalabilidade.',
+    'certs.c3.title': 'Discover — Desenvolvimento Web',
+    'certs.c3.desc': 'Fundamentos de desenvolvimento web, JavaScript moderno (ES6+), HTML5, CSS3, protocolos HTTP e lógica de programação front-end.',
+    'certs.c3.date': 'Ago – Dez 2026',
+
+    'projects.eyebrow': 'Portfólio',
+    'projects.title1': 'Meus',
+    'projects.title2': 'Projetos',
+    'projects.prev': 'Projeto anterior',
+    'projects.next': 'Próximo projeto',
+
+    'contact.eyebrow': 'Contato',
+    'contact.title1': 'Vamos construir algo',
+    'contact.title2': 'juntos?',
+    'contact.text': 'Estou aberto a novas oportunidades, projetos e parcerias. Me mande uma mensagem e eu respondo o quanto antes!',
+    'contact.cta': 'Enviar e-mail',
+    'contact.phone': 'Telefone / WhatsApp',
+    'contact.location': 'Localização',
+
+    'footer.rights': 'Todos os direitos reservados.',
+    'footer.top': 'Voltar ao topo ↑',
+  },
+
+  en: {
+    'meta.title': 'Pedro Amaral | Full Stack Developer',
+
+    'nav.home': 'Home',
+    'nav.about': 'About',
+    'nav.experience': 'Experience',
+    'nav.skills': 'Skills',
+    'nav.certificates': 'Certificates',
+    'nav.projects': 'Projects',
+    'nav.contact': 'Contact',
+    'nav.menu': 'Open menu',
+    'theme.toggle': 'Toggle light/dark theme',
+
+    'hero.greeting': "Hi, I'm",
+    'hero.role': 'Junior Full Stack Developer',
+    'hero.desc': 'I build modern, responsive web applications with Angular, TypeScript and C#/.NET. Passionate about clean code, great interfaces and turning complex problems into simple solutions.',
+    'hero.cv': 'Download CV',
+    'hero.hire': 'Hire Me',
+    'hero.photoAlt': 'Photo of Pedro Henrique Teixeira Amaral',
+
+    'about.eyebrow': 'About me',
+    'about.title1': 'Turning ideas into',
+    'about.title2': 'digital reality',
+    'about.text1': "I'm a Junior Full Stack Developer with hands-on experience building web applications using Angular 16+, TypeScript, HTML5 and CSS/SCSS on the front end, and C#, .NET 6 and SQL/NoSQL databases on the back end.",
+    'about.text2': 'I enjoy building responsive interfaces and efficient APIs while applying clean code best practices. I am collaborative, adaptable and always learning about AI automation and cloud to solve complex problems as a team.',
+    'about.stat1': 'Years of experience',
+    'about.stat2': 'Technologies',
+    'about.stat3': 'Dedication',
+    'about.country': 'Brazil',
+    'about.education': 'High School Diploma — EEEFM Francelina Carneiro Setúbal (2023)',
+    'about.languages': 'Portuguese (native)',
+    'about.cta': "Let's Talk",
+
+    'exp.eyebrow': 'Career',
+    'exp.title1': 'Professional',
+    'exp.title2': 'Experience',
+    'exp.role': 'Junior Full Stack Developer (Front-end Focus)',
+    'exp.period': '10/2023 – Present',
+    'exp.item1': 'Development and evolution of new features for web applications using Angular 16+ and C#/.NET 6.',
+    'exp.item2': 'Building responsive and dynamic interfaces with HTML5, CSS/SCSS and TypeScript, focusing on UX and animations.',
+    'exp.item3': 'Development and integration of RESTful APIs and implementation of business rules.',
+    'exp.item4': 'Data modeling and manipulation using SQL and NoSQL databases.',
+    'exp.item5': 'Writing unit and integration tests to ensure quality.',
+    'exp.item6': 'Taking part in code reviews, QA testing and agile routines.',
+    'exp.tagAgile': 'Agile Methodologies',
+
+    'skills.eyebrow': 'Expertise',
+    'skills.title1': 'Skills &',
+    'skills.title2': 'Technologies',
+    'skills.softTitle': 'Soft Skills',
+
+    'certs.eyebrow': 'Achievements',
+    'certs.title1': 'Courses &',
+    'certs.title2': 'Certifications',
+    'certs.done': 'Completed',
+    'certs.progress': 'In progress',
+    'certs.c1.title': 'AI Agents with n8n (Extension Course)',
+    'certs.c1.issuer': 'Rocketseat College of Technology · 4h',
+    'certs.c1.desc': 'Building and managing AI agents on the n8n no-code platform, advanced data handling and scalable automations.',
+    'certs.c1.date': 'Mar 2026',
+    'certs.c2.title': 'Cloud Computing Fundamentals and AWS Architecture',
+    'certs.c2.desc': 'Cloud computing concepts, core Amazon Web Services (AWS) services, instance management, storage and scalability.',
+    'certs.c3.title': 'Discover — Web Development',
+    'certs.c3.desc': 'Web development fundamentals, modern JavaScript (ES6+), HTML5, CSS3, HTTP protocols and front-end programming logic.',
+    'certs.c3.date': 'Aug – Dec 2026',
+
+    'projects.eyebrow': 'Portfolio',
+    'projects.title1': 'My',
+    'projects.title2': 'Projects',
+    'projects.prev': 'Previous project',
+    'projects.next': 'Next project',
+
+    'contact.eyebrow': 'Contact',
+    'contact.title1': "Let's build something",
+    'contact.title2': 'together?',
+    'contact.text': "I'm open to new opportunities, projects and partnerships. Send me a message and I'll get back to you as soon as possible!",
+    'contact.cta': 'Send an email',
+    'contact.phone': 'Phone / WhatsApp',
+    'contact.location': 'Location',
+
+    'footer.rights': 'All rights reserved.',
+    'footer.top': 'Back to top ↑',
+  },
+};
+
+/* Habilidades técnicas — level = autoavaliação (0–100), ajuste à vontade */
+const skillsData = [
+  { name: 'Angular 16+',        level: 85, badge: 'A',    color: '#DD0031' },
+  { name: 'TypeScript / JS',    level: 85, badge: 'TS',   color: '#3178C6' },
+  { name: 'HTML5 / CSS3',       level: 90, badge: '</>',  color: '#E34F26' },
+  { name: 'SCSS',               level: 85, badge: 'S',    color: '#CC6699' },
+  { name: 'C# / .NET 6',        level: 75, badge: 'C#',   color: '#6D3FD8' },
+  { name: 'SQL / NoSQL',        level: 70, badge: 'DB',   color: '#0F8FA8' },
+  { name: 'Git & GitHub',       level: 80, badge: 'git',  color: '#F05032' },
+  { name: { pt: 'IA com n8n', en: 'AI with n8n' }, level: 70, badge: 'n8n', color: '#EA4B71' },
+  { name: 'AWS Cloud',          level: 60, badge: 'aws',  color: '#FF9900', dark: true },
+];
+
+const extraSkills = {
+  pt: ['APIs RESTful', 'Testes Unitários e de Integração', 'Code Review & QA', 'Interfaces Responsivas', 'Desenvolvimento Mobile', 'Metodologias Ágeis'],
+  en: ['RESTful APIs', 'Unit & Integration Testing', 'Code Review & QA', 'Responsive Interfaces', 'Mobile Development', 'Agile Methodologies'],
+};
+
+const softSkills = {
+  pt: ['Trabalho em equipe', 'Comunicação e colaboração', 'Adaptabilidade', 'Resolução de problemas', 'Organização', 'Compromisso com qualidade', 'Aprendizado contínuo'],
+  en: ['Teamwork', 'Communication & collaboration', 'Adaptability', 'Problem solving', 'Organization', 'Commitment to quality', 'Continuous learning'],
+};
+
+/* Projetos / áreas de atuação */
+const projectsData = [
+  {
+    theme: 'dashboard',
+    title: { pt: 'Aplicações Web Corporativas', en: 'Corporate Web Applications' },
+    subtitle: { pt: 'Vila Info · Front-end', en: 'Vila Info · Front-end' },
+    desc: {
+      pt: 'Novas funcionalidades e telas responsivas em Angular 16+, com foco em UX, animações e componentes reutilizáveis.',
+      en: 'New features and responsive screens in Angular 16+, focused on UX, animations and reusable components.',
+    },
+    tags: ['Angular', 'TypeScript', 'SCSS'],
+  },
+  {
+    theme: 'api',
+    title: { pt: 'APIs RESTful & Regras de Negócio', en: 'RESTful APIs & Business Rules' },
+    subtitle: { pt: 'Vila Info · Back-end', en: 'Vila Info · Back-end' },
+    desc: {
+      pt: 'Desenvolvimento e integração de APIs com C#/.NET 6, modelagem de dados SQL/NoSQL e testes automatizados.',
+      en: 'API development and integration with C#/.NET 6, SQL/NoSQL data modeling and automated tests.',
+    },
+    tags: ['C#', '.NET 6', 'SQL', 'NoSQL'],
+  },
+  {
+    theme: 'automation',
+    title: { pt: 'Agentes de IA com n8n', en: 'AI Agents with n8n' },
+    subtitle: { pt: 'Automação · Rocketseat', en: 'Automation · Rocketseat' },
+    desc: {
+      pt: 'Fluxos de automação e agentes de IA no n8n, com manipulação avançada de dados e integrações escaláveis.',
+      en: 'Automation workflows and AI agents in n8n, with advanced data handling and scalable integrations.',
+    },
+    tags: ['n8n', 'IA / AI', 'Workflows'],
+  },
+  {
+    theme: 'cloud',
+    title: { pt: 'Arquitetura em Nuvem AWS', en: 'AWS Cloud Architecture' },
+    subtitle: { pt: 'Cloud · Estudos', en: 'Cloud · Studies' },
+    desc: {
+      pt: 'Estudos de arquitetura AWS: instâncias, armazenamento e estratégias de escalabilidade para aplicações web.',
+      en: 'AWS architecture studies: instances, storage and scalability strategies for web applications.',
+    },
+    tags: ['AWS', 'Cloud', 'EC2 / S3'],
+  },
+  {
+    theme: 'portfolio',
+    title: { pt: 'Portfólio Pessoal', en: 'Personal Portfolio' },
+    subtitle: { pt: 'Site bilíngue', en: 'Bilingual website' },
+    desc: {
+      pt: 'Este site: HTML, CSS e JavaScript puros, responsivo, com tema claro/escuro e troca de idioma PT/EN.',
+      en: 'This website: vanilla HTML, CSS and JavaScript, responsive, with light/dark theme and PT/EN language switch.',
+    },
+    tags: ['HTML', 'CSS', 'JavaScript'],
+  },
+];
