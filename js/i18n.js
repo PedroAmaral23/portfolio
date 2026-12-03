@@ -76,6 +76,12 @@ const translations = {
     'projects.title2': 'Projetos',
     'projects.prev': 'Projeto anterior',
     'projects.next': 'Próximo projeto',
+    'projects.personal': 'Projetos pessoais',
+    'projects.experience': 'Experiências profissionais e estudos',
+    'projects.currentStack': 'Tecnologias atuais',
+    'projects.plannedStack': 'Tecnologias planejadas',
+    'projects.repository': 'GitHub',
+    'projects.demo': 'Ver site',
 
     'contact.eyebrow': 'Contato',
     'contact.title1': 'Vamos construir algo',
@@ -160,6 +166,12 @@ const translations = {
     'projects.title2': 'Projects',
     'projects.prev': 'Previous project',
     'projects.next': 'Next project',
+    'projects.personal': 'Personal projects',
+    'projects.experience': 'Professional experience and studies',
+    'projects.currentStack': 'Current technologies',
+    'projects.plannedStack': 'Planned technologies',
+    'projects.repository': 'GitHub',
+    'projects.demo': 'View site',
 
     'contact.eyebrow': 'Contact',
     'contact.title1': "Let's build something",
@@ -198,7 +210,7 @@ const softSkills = {
 };
 
 /* Projetos / áreas de atuação */
-const projectsData = [
+const experienceProjects = [
   {
     theme: 'dashboard',
     title: { pt: 'Aplicações Web Corporativas', en: 'Corporate Web Applications' },
@@ -239,14 +251,48 @@ const projectsData = [
     },
     tags: ['AWS', 'Cloud', 'EC2 / S3'],
   },
+];
+
+const personalProjects = [
   {
-    theme: 'portfolio',
-    title: { pt: 'Portfólio Pessoal', en: 'Personal Portfolio' },
-    subtitle: { pt: 'Site bilíngue', en: 'Bilingual website' },
+    title: 'FlowDesk',
+    subtitle: { pt: 'Em desenvolvimento · Protótipo', en: 'In development · Prototype' },
     desc: {
-      pt: 'Este site: HTML, CSS e JavaScript puros, responsivo, com tema claro/escuro e troca de idioma PT/EN.',
-      en: 'This website: vanilla HTML, CSS and JavaScript, responsive, with light/dark theme and PT/EN language switch.',
+      pt: 'Painel de projetos e tarefas com indicadores de progresso, filtros e busca. Permite criar, editar e concluir tarefas, com alterações salvas no navegador.',
+      en: 'Project and task dashboard with progress metrics, filters, and search. Create, edit, and complete tasks, with changes saved in the browser.',
+    },
+    image: {
+      src: 'assets/flowdesk-desktop.png',
+      darkSrc: 'assets/flowdesk-escuro.png',
+      alt: { pt: 'Painel do FlowDesk com indicadores e gráficos de projetos e tarefas', en: 'FlowDesk dashboard with project and task metrics and charts' },
+    },
+    tags: ['HTML', 'CSS', 'JavaScript', 'SVG'],
+    plannedStack: ['Angular', 'TypeScript', 'SCSS', 'C#', 'ASP.NET Core', 'EF Core', 'PostgreSQL', 'xUnit', 'Playwright', 'Docker', 'GitHub Actions'],
+    repository: 'https://github.com/PedroAmaral23/flowdesk',
+  },
+  {
+    title: 'Release Notes Automation',
+    subtitle: { pt: 'Automação experimental', en: 'Experimental automation' },
+    desc: {
+      pt: 'Gera notas de versão categorizadas a partir de commits e itens de trabalho do Azure DevOps. No workflow principal do GitHub Actions, a publicação no Slack e no Google Docs fica desativada pelo modo de simulação.',
+      en: 'Generates categorized release notes from commits and Azure DevOps work items. The main GitHub Actions workflow runs in dry-run mode, with publishing to Slack and Google Docs disabled.',
+    },
+    tags: ['JavaScript', 'Node.js', 'GitHub Actions', 'Azure DevOps'],
+    repository: 'https://github.com/PedroAmaral23/release-notes',
+  },
+  {
+    title: 'Developer Portfolio',
+    subtitle: { pt: 'Portfólio profissional bilíngue', en: 'Bilingual professional portfolio' },
+    desc: {
+      pt: 'Site responsivo que reúne experiência profissional, habilidades, certificações e projetos. A escolha de idioma e tema é salva no navegador.',
+      en: 'Responsive website showcasing professional experience, skills, certifications, and projects. Language and theme preferences are saved in the browser.',
     },
     tags: ['HTML', 'CSS', 'JavaScript'],
+    image: {
+      src: 'assets/developer-portfolio.jpg',
+      alt: { pt: 'Página inicial do portfólio de Pedro Amaral', en: 'Pedro Amaral’s portfolio homepage' },
+    },
+    repository: 'https://github.com/PedroAmaral23/portfolio',
+    demo: 'https://portifolio-pedro-amaral.vercel.app/',
   },
 ];

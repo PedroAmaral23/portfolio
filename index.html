@@ -308,22 +308,28 @@
     <!-- ================= PROJECTS ================= -->
     <section class="projects section" id="projects">
       <div class="container">
-        <div class="projects__head">
-          <div>
-            <span class="eyebrow reveal" data-i18n="projects.eyebrow">Portfólio</span>
-            <h2 class="section__title reveal"><span data-i18n="projects.title1">Meus</span> <span class="text-gradient" data-i18n="projects.title2">Projetos</span></h2>
-          </div>
+        <span class="eyebrow reveal" data-i18n="projects.eyebrow">Portfólio</span>
+        <h2 class="section__title reveal" id="projects-title"><span data-i18n="projects.title1">Meus</span> <span class="text-gradient" data-i18n="projects.title2">Projetos</span></h2>
+
+        <div class="projects__tabs" role="tablist" aria-labelledby="projects-title">
+          <button type="button" class="projects__tab" role="tab" id="projects-personal-tab" aria-controls="projects-personal" aria-selected="true" data-i18n="projects.personal">Projetos pessoais</button>
+          <button type="button" class="projects__tab" role="tab" id="projects-experience-tab" aria-controls="projects-experience" aria-selected="false" tabindex="-1" data-i18n="projects.experience">Experiências profissionais e estudos</button>
+        </div>
+
+        <div class="projects__panel" id="projects-personal" role="tabpanel" aria-labelledby="projects-personal-tab" tabindex="0">
+          <div class="projects__grid" id="personal-projects-grid"></div>
+        </div>
+        <div class="projects__panel" id="projects-experience" role="tabpanel" aria-labelledby="projects-experience-tab" tabindex="0" hidden>
           <div class="carousel__controls">
-            <button class="icon-btn icon-btn--outline" id="prev-project" data-i18n-aria="projects.prev" aria-label="Projeto anterior">
+            <button type="button" class="icon-btn icon-btn--outline" id="prev-project" aria-controls="projects-track" data-i18n-aria="projects.prev" aria-label="Projeto anterior">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg>
             </button>
-            <button class="icon-btn icon-btn--outline" id="next-project" data-i18n-aria="projects.next" aria-label="Próximo projeto">
+            <button type="button" class="icon-btn icon-btn--outline" id="next-project" aria-controls="projects-track" data-i18n-aria="projects.next" aria-label="Próximo projeto">
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg>
             </button>
           </div>
+          <div class="carousel" id="projects-track"></div>
         </div>
-
-        <div class="carousel" id="projects-track"><!-- preenchido via JS --></div>
       </div>
     </section>
 

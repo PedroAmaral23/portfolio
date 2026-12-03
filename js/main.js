@@ -42,12 +42,6 @@
         <svg viewBox="0 0 64 40"><path d="M18 34a10 10 0 0 1-1.2-19.9A14 14 0 0 1 44 12a10 10 0 0 1 2 22z"/></svg>
         <div class="mock__servers"><b></b><b></b><b></b></div>
       </div>`,
-    portfolio: `
-      <div class="mock mock--site">
-        <div class="mock__bar"><i></i><i></i><i></i></div>
-        <div class="mock__hero"><div><b></b><b class="w"></b><b class="s"></b></div><span class="avatar"></span></div>
-        <div class="mock__row"><span></span><span></span><span></span></div>
-      </div>`,
   };
 
   /* ---------------- Render de listas ---------------- */
@@ -72,10 +66,38 @@
   }
 
   function renderProjects() {
-    const track = document.getElementById('projects-track');
-    track.innerHTML = projectsData.map((p) => `
+    const dict = translations[currentLang];
+    document.getElementById('personal-projects-grid').innerHTML = personalProjects.map((project) => {
+      const { title, image, tags, plannedStack, repository, demo } = project;
+      const imageTag = (src, theme = '') => `<img ${theme ? `class="project__image--${theme}"` : ''} src="${src}" alt="${pick(image.alt)}" loading="lazy" decoding="async">`;
+
+      return `
+        <article class="project project--personal card">
+          ${image ? `
+            <div class="project__media project__media--screenshot">
+              ${imageTag(image.src, image.darkSrc ? 'light' : '')}
+              ${image.darkSrc ? imageTag(image.darkSrc, 'dark') : ''}
+            </div>` : ''}
+          <div class="project__body">
+            <h3>${title}</h3>
+            <p class="project__sub">${pick(project.subtitle)}</p>
+            <p class="project__desc">${pick(project.desc)}</p>
+            ${plannedStack ? `<p class="project__stack-label">${dict['projects.currentStack']}</p>` : ''}
+            <div class="tags tags--sm">${tags.map((tag) => `<span>${tag}</span>`).join('')}</div>
+            ${plannedStack ? `
+              <p class="project__stack-label">${dict['projects.plannedStack']}</p>
+              <p class="project__stack">${plannedStack.join(', ')}</p>` : ''}
+            <div class="project__links">
+              <a class="btn btn--ghost btn--sm" href="${repository}" aria-label="${dict['projects.repository']} · ${title}">${dict['projects.repository']}</a>
+              ${demo ? `<a class="project__demo" href="${demo}" aria-label="${dict['projects.demo']} · ${title}">${dict['projects.demo']}</a>` : ''}
+            </div>
+          </div>
+        </article>`;
+    }).join('');
+
+    document.getElementById('projects-track').innerHTML = experienceProjects.map((p) => `
       <article class="project card">
-        <div class="project__media project__media--${p.theme}">${mockups[p.theme]}</div>
+        <div class="project__media project__media--${p.theme}" aria-hidden="true">${mockups[p.theme]}</div>
         <div class="project__body">
           <h3>${pick(p.title)}</h3>
           <p class="project__sub">${pick(p.subtitle)}</p>
@@ -205,14 +227,57 @@
   }, { threshold: 0.6 });
   document.querySelectorAll('.counter').forEach((el) => counterObserver.observe(el));
 
-  /* ---------------- Carrossel ---------------- */
+  /* ---------------- Categorias e carrossel de projetos ---------------- */
+  const tabs = [...document.querySelectorAll('.projects__tab')];
   const track = document.getElementById('projects-track');
-  const step = () => {
-    const card = track.querySelector('.project');
-    return card ? card.offsetWidth + parseFloat(getComputedStyle(track).columnGap || 24) : 300;
+  const previousProject = document.getElementById('prev-project');
+  const nextProject = document.getElementById('next-project');
+  const controls = previousProject.parentElement;
+  const reducedMotion = matchMedia('(prefers-reduced-motion: reduce)');
+
+  function updateCarouselControls() {
+    const overflow = track.scrollWidth - track.clientWidth;
+    controls.hidden = overflow <= 1;
+    previousProject.setAttribute('aria-disabled', String(track.scrollLeft <= 1));
+    nextProject.setAttribute('aria-disabled', String(overflow - track.scrollLeft <= 1));
+  }
+
+  function selectProjectTab(selectedTab) {
+    tabs.forEach((tab) => {
+      const selected = tab === selectedTab;
+      tab.setAttribute('aria-selected', String(selected));
+      tab.tabIndex = selected ? 0 : -1;
+      document.getElementById(tab.getAttribute('aria-controls')).hidden = !selected;
+    });
+    selectedTab.focus();
+    updateCarouselControls();
+  }
+
+  tabs.forEach((tab, index) => {
+    tab.addEventListener('click', () => selectProjectTab(tab));
+    tab.addEventListener('keydown', (event) => {
+      const targetIndex = {
+        ArrowLeft: (index + tabs.length - 1) % tabs.length,
+        ArrowRight: (index + 1) % tabs.length,
+        Home: 0,
+        End: tabs.length - 1,
+      }[event.key];
+      if (targetIndex === undefined) return;
+      event.preventDefault();
+      selectProjectTab(tabs[targetIndex]);
+    });
+  });
+
+  const scrollProjects = (button, direction) => {
+    if (button.getAttribute('aria-disabled') === 'true') return;
+    const card = track.firstElementChild;
+    const step = card.getBoundingClientRect().width + parseFloat(getComputedStyle(track).columnGap);
+    track.scrollBy({ left: direction * step, behavior: reducedMotion.matches ? 'instant' : 'smooth' });
   };
-  document.getElementById('prev-project').addEventListener('click', () => track.scrollBy({ left: -step(), behavior: 'smooth' }));
-  document.getElementById('next-project').addEventListener('click', () => track.scrollBy({ left: step(), behavior: 'smooth' }));
+  previousProject.addEventListener('click', () => scrollProjects(previousProject, -1));
+  nextProject.addEventListener('click', () => scrollProjects(nextProject, 1));
+  track.addEventListener('scroll', updateCarouselControls, { passive: true });
+  new ResizeObserver(updateCarouselControls).observe(track);
 
   /* ---------------- Init ---------------- */
   document.getElementById('year').textContent = new Date().getFullYear();
