@@ -418,38 +418,62 @@ svg { width: 1em; height: 1em; }
 /* =========================================================
    Skills
    ========================================================= */
-.skills__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.1rem; }
-.skill { display: flex; align-items: center; gap: 1rem; padding: 1.1rem 1.2rem; }
-.skill__badge {
-  flex-shrink: 0;
-  width: 48px; height: 48px;
-  display: grid; place-items: center;
-  border-radius: 12px;
-  background: var(--c);
-  color: #fff;
-  font-weight: 800;
-  font-size: .95rem;
-  letter-spacing: -.02em;
-  box-shadow: 0 8px 20px -8px var(--c);
+.skills .eyebrow { color: var(--text-2); }
+.skills__grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 1.1rem; }
+.skill-category {
+  grid-column: span 2;
+  background: var(--surface-solid);
+  padding: 1.15rem 1.25rem 1.3rem;
 }
-.skill__badge--dark { color: #232f3e; }
-.skill__info { flex: 1; min-width: 0; }
-.skill__top { display: flex; justify-content: space-between; align-items: baseline; margin-bottom: .5rem; gap: .5rem; }
-.skill__top h3 { font-size: .95rem; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.skill__top span { font-size: .8rem; color: var(--text-3); }
-.skill__bar { height: 7px; border-radius: 99px; background: rgba(124, 58, 237, .15); overflow: hidden; }
-.skill__bar span {
-  display: block; height: 100%; width: 0;
-  border-radius: inherit;
-  background: var(--grad);
-  transition: width 1.4s var(--ease);
+.skill-category:nth-child(n + 4) { grid-column: span 3; }
+.skill-category:hover { border-color: var(--border); transform: none; }
+.skill-category__title {
+  display: flex;
+  align-items: center;
+  gap: .6rem;
+  margin-bottom: .9rem;
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.35;
 }
-.skills__grid.animate .skill__bar span { width: var(--w); }
-.skills__extra { grid-column: 1 / -1; justify-content: center; margin-top: .6rem; }
+.skill-category__title svg {
+  flex: 0 0 1.25rem;
+  width: 1.25rem;
+  height: 1.25rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.65;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.skill-category__groups { display: grid; gap: .8rem; }
+.skill-group__contexts,
+.skill-group__technologies { display: flex; flex-wrap: wrap; gap: .35rem; }
+.skill-group__contexts { margin-bottom: .45rem; }
+.skill-context {
+  padding: .15rem .55rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  color: var(--text);
+  font-size: .75rem;
+  font-weight: 600;
+}
+.skill-context--professional { background: rgba(124, 58, 237, .14); }
+.skill-context--personal { background: rgba(99, 102, 241, .11); }
+.skill-context--study { background: rgba(34, 211, 238, .10); }
+.skill-group__technologies li {
+  padding: .22rem .55rem;
+  border: 1px solid var(--border);
+  border-radius: .5rem;
+  color: var(--text-2);
+  font-size: .85rem;
+  font-weight: 500;
+}
 
 .soft { margin-top: 3rem; text-align: center; }
 .soft__title { font-size: 1.15rem; font-weight: 600; margin-bottom: 1rem; }
 .soft .tags { justify-content: center; }
+.soft .tags li { display: flex; }
 
 /* =========================================================
    Certificados
@@ -706,6 +730,9 @@ a.contact-item:hover { border-color: var(--border-strong); transform: translateX
 @media (max-width: 1100px) {
   .nav__link { padding: .45rem .55rem; font-size: .82rem; }
   .carousel { grid-auto-columns: calc((100% - 2 * 1.3rem) / 3); }
+  .skills__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .skill-category:nth-child(n) { grid-column: auto; }
+  .skill-category:last-child { grid-column: 1 / -1; }
 }
 
 @media (max-width: 960px) {
@@ -738,7 +765,6 @@ a.contact-item:hover { border-color: var(--border-strong); transform: translateX
   .about__grid { gap: 2.5rem; }
   .about__blob { width: min(300px, 100%); }
   .certs__visual { display: none; }
-  .skills__grid { grid-template-columns: repeat(2, 1fr); }
   .exp-card__list { grid-template-columns: 1fr; }
   .contact__box { padding: 2rem; gap: 2rem; }
 }
@@ -754,7 +780,7 @@ a.contact-item:hover { border-color: var(--border-strong); transform: translateX
   .hero__visual { min-height: 330px; }
   .float-badge { width: 50px; height: 50px; border-radius: 14px; font-size: .95rem; }
   .float-badge svg { width: 28px; height: 28px; }
-  .skills__grid { grid-template-columns: 1fr; }
+  .skills__grid { grid-template-columns: minmax(0, 1fr); }
   .stats { gap: .6rem; }
   .stat strong { font-size: 1.35rem; }
   .cert { flex-wrap: wrap; }

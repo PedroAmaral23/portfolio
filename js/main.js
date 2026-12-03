@@ -45,24 +45,38 @@
   };
 
   /* ---------------- Render de listas ---------------- */
+  const skillIcons = {
+    frontend: '<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 8h18m-11 3-3 3 3 3m4-6 3 3-3 3"/>',
+    backend: '<ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/>',
+    devops: '<circle cx="6" cy="5" r="2"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="5" r="2"/><path d="M6 7v10m12-10a7 7 0 0 1-7 7H6"/>',
+    quality: '<path d="M12 22s7-3 7-9V5l-7-3-7 3v8c0 6 7 9 7 9Z"/><path d="m9 12 2 2 4-4"/>',
+    cloud: '<path d="M7 18a4 4 0 1 1 .7-7.9 5 5 0 0 1 9.6 1.2A3.4 3.4 0 1 1 18 18Z"/>',
+  };
+
   function renderSkills() {
+    const dict = translations[currentLang];
     const grid = document.getElementById('skills-grid');
-    grid.innerHTML = skillsData.map((s) => `
-      <div class="skill card reveal visible">
-        <span class="skill__badge${s.dark ? ' skill__badge--dark' : ''}" style="--c:${s.color}">${s.badge.replace('<', '&lt;').replace('>', '&gt;')}</span>
-        <div class="skill__info">
-          <div class="skill__top"><h3>${pick(s.name)}</h3><span>${s.level}%</span></div>
-          <div class="skill__bar"><span style="--w:${s.level}%"></span></div>
+    grid.innerHTML = skillCategories.map(({ id, groups }) => `
+      <div class="skill-category card">
+        <h3 class="skill-category__title">
+          <svg viewBox="0 0 24 24" aria-hidden="true">${skillIcons[id]}</svg>
+          ${dict['skills.' + id]}
+        </h3>
+        <div class="skill-category__groups">
+          ${groups.map(({ contexts, technologies }) => `
+            <div class="skill-group">
+              <h4 class="skill-group__contexts">
+                ${contexts.map((context) => `<span class="skill-context skill-context--${context}">${dict['skills.context.' + context]}</span>`).join(' ')}
+              </h4>
+              <ul class="skill-group__technologies" role="list">
+                ${technologies.map((technology) => `<li>${pick(technology)}</li>`).join('')}
+              </ul>
+            </div>`).join('')}
         </div>
       </div>`).join('');
 
-    const extras = extraSkills[currentLang].map((t) => `<span>${t}</span>`).join('');
-    grid.insertAdjacentHTML('beforeend', `<div class="skills__extra tags">${extras}</div>`);
-
     document.getElementById('soft-skills').innerHTML =
-      softSkills[currentLang].map((t) => `<span>${t}</span>`).join('');
-
-    observeBars();
+      softSkills[currentLang].map((skill) => `<li><span>${skill}</span></li>`).join('');
   }
 
   function renderProjects() {
@@ -197,16 +211,6 @@
     });
   }, { threshold: 0.12 });
   document.querySelectorAll('.reveal').forEach((el) => revealObserver.observe(el));
-
-  function observeBars() {
-    const grid = document.getElementById('skills-grid');
-    const io = new IntersectionObserver((entries) => {
-      entries.forEach((e) => {
-        if (e.isIntersecting) { grid.classList.add('animate'); io.disconnect(); }
-      });
-    }, { threshold: 0.2 });
-    io.observe(grid);
-  }
 
   /* ---------------- Contadores ---------------- */
   const counterObserver = new IntersectionObserver((entries) => {

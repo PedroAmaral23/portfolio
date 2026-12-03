@@ -9,7 +9,7 @@ This single-page portfolio presents my work as a full-stack developer, with an o
 - Responsive layout with section navigation and a collapsible menu on smaller screens.
 - Brazilian Portuguese and English versions with the selected language saved in the browser.
 - Light and dark themes with the selected theme saved in the browser.
-- Animated skill indicators and an interactive project carousel.
+- Skills grouped by category and usage context, plus an interactive project carousel.
 - Downloadable résumé and contact links.
 
 ## Technologies

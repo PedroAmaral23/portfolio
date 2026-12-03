@@ -55,6 +55,14 @@ const translations = {
     'skills.title1': 'Habilidades &',
     'skills.title2': 'Tecnologias',
     'skills.softTitle': 'Competências',
+    'skills.frontend': 'Front-end',
+    'skills.backend': 'Back-end e banco de dados',
+    'skills.devops': 'DevOps e automação',
+    'skills.quality': 'Qualidade de software',
+    'skills.cloud': 'Cloud e inteligência artificial',
+    'skills.context.professional': 'Uso profissional',
+    'skills.context.personal': 'Projetos pessoais',
+    'skills.context.study': 'Em estudo',
 
     'certs.eyebrow': 'Conquistas',
     'certs.title1': 'Cursos &',
@@ -145,6 +153,14 @@ const translations = {
     'skills.title1': 'Skills &',
     'skills.title2': 'Technologies',
     'skills.softTitle': 'Soft Skills',
+    'skills.frontend': 'Front-end',
+    'skills.backend': 'Back-end and databases',
+    'skills.devops': 'DevOps and automation',
+    'skills.quality': 'Software quality',
+    'skills.cloud': 'Cloud and artificial intelligence',
+    'skills.context.professional': 'Professional use',
+    'skills.context.personal': 'Personal projects',
+    'skills.context.study': 'Studying',
 
     'certs.eyebrow': 'Achievements',
     'certs.title1': 'Courses &',
@@ -187,22 +203,57 @@ const translations = {
 };
 
 /* Habilidades técnicas — level = autoavaliação (0–100), ajuste à vontade */
-const skillsData = [
-  { name: 'Angular 16+',        level: 85, badge: 'A',    color: '#DD0031' },
-  { name: 'TypeScript / JS',    level: 85, badge: 'TS',   color: '#3178C6' },
-  { name: 'HTML5 / CSS3',       level: 90, badge: '</>',  color: '#E34F26' },
-  { name: 'SCSS',               level: 85, badge: 'S',    color: '#CC6699' },
-  { name: 'C# / .NET 6',        level: 75, badge: 'C#',   color: '#6D3FD8' },
-  { name: 'SQL / NoSQL',        level: 70, badge: 'DB',   color: '#0F8FA8' },
-  { name: 'Git & GitHub',       level: 80, badge: 'git',  color: '#F05032' },
-  { name: { pt: 'IA com n8n', en: 'AI with n8n' }, level: 70, badge: 'n8n', color: '#EA4B71' },
-  { name: 'AWS Cloud',          level: 60, badge: 'aws',  color: '#FF9900', dark: true },
+const skillCategories = [
+  {
+    id: 'frontend',
+    groups: [
+      { contexts: ['professional'], technologies: ['Angular 16+', 'TypeScript', 'HTML5', 'CSS3', 'SCSS', 'RxJS', 'Angular Material'] },
+      { contexts: ['personal'], technologies: ['JavaScript'] },
+    ],
+  },
+  {
+    id: 'backend',
+    groups: [
+      { contexts: ['professional'], technologies: ['C#', '.NET 6', 'REST APIs', 'SQL', 'NoSQL'] },
+      { contexts: ['personal'], technologies: ['Node.js'] },
+    ],
+  },
+  {
+    id: 'devops',
+    groups: [
+      { contexts: ['professional', 'personal'], technologies: ['Git', 'Azure DevOps'] },
+      { contexts: ['personal'], technologies: ['GitHub', 'GitHub Actions', 'CI', 'Slack Webhooks', 'Google Docs API'] },
+    ],
+  },
+  {
+    id: 'quality',
+    groups: [
+      {
+        contexts: ['professional'],
+        technologies: [
+          { pt: 'Testes unitários', en: 'Unit testing' },
+          { pt: 'Testes de integração', en: 'Integration testing' },
+          'Code Review',
+          'QA',
+        ],
+      },
+      { contexts: ['personal'], technologies: ['Playwright', 'CodeQL'] },
+    ],
+  },
+  {
+    id: 'cloud',
+    groups: [
+      {
+        contexts: ['study'],
+        technologies: [
+          { pt: 'AWS (fundamentos)', en: 'AWS (fundamentals)' },
+          'n8n',
+          { pt: 'Agentes de IA', en: 'AI agents' },
+        ],
+      },
+    ],
+  },
 ];
-
-const extraSkills = {
-  pt: ['APIs RESTful', 'Testes Unitários e de Integração', 'Code Review & QA', 'Interfaces Responsivas', 'Desenvolvimento Mobile', 'Metodologias Ágeis'],
-  en: ['RESTful APIs', 'Unit & Integration Testing', 'Code Review & QA', 'Responsive Interfaces', 'Mobile Development', 'Agile Methodologies'],
-};
 
 const softSkills = {
   pt: ['Trabalho em equipe', 'Comunicação e colaboração', 'Adaptabilidade', 'Resolução de problemas', 'Organização', 'Compromisso com qualidade', 'Aprendizado contínuo'],

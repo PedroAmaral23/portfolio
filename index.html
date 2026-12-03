@@ -216,16 +216,16 @@
     </section>
 
     <!-- ================= SKILLS ================= -->
-    <section class="skills section" id="skills">
+    <section class="skills section" id="skills" aria-labelledby="skills-title">
       <div class="container">
         <span class="eyebrow reveal" data-i18n="skills.eyebrow">Especialidades</span>
-        <h2 class="section__title reveal"><span data-i18n="skills.title1">Habilidades &amp;</span> <span class="text-gradient" data-i18n="skills.title2">Tecnologias</span></h2>
+        <h2 class="section__title reveal" id="skills-title"><span data-i18n="skills.title1">Habilidades &amp;</span> <span class="text-gradient" data-i18n="skills.title2">Tecnologias</span></h2>
 
         <div class="skills__grid" id="skills-grid"><!-- preenchido via JS --></div>
 
         <div class="soft reveal">
           <h3 class="soft__title" data-i18n="skills.softTitle">Competências</h3>
-          <div class="tags tags--lg" id="soft-skills"><!-- preenchido via JS --></div>
+          <ul class="tags tags--lg" id="soft-skills" role="list"><!-- preenchido via JS --></ul>
         </div>
       </div>
     </section>
